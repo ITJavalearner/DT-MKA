@@ -1,0 +1,5 @@
+attack,trials,detected,detectRate
+honest_accept,1000,1000,1.0000
+forged_signature,1000,1000,1.0000
+dilution_padding,1000,1000,1.0000
+isolation_below_kappa,1000,1000,1.0000

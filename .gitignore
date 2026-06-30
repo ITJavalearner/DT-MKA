@@ -1,0 +1,12 @@
+# Go build outputs
+/bin/
+*.test
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Downloaded datasets and scratch outputs
+/data/
+/tables/
+fl_accuracy.pdf
